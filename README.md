@@ -2,7 +2,7 @@
 
 I'm a full-stack developer in Faisalabad, Pakistan. For more than 5 years, I've built web apps, most of them in Laravel and PHP, with React, Next.js or Vue on the front end.
 
-I work remotely for two software companies: ViteSol since August 2026, and Ranksol since 2023 as a senior developer.
+I work remotely for two software companies: ViteSol since August 2026, and Ranksol since 2023 as a senior developer. I have a BS in Computer Science from Government College University, Faisalabad.
 
 ## What I build
 
