@@ -20,6 +20,6 @@ PHP, Laravel, Livewire, JavaScript, TypeScript, React, Next.js, Vue, Node.js, Ne
 
 Most of my repositories are private. My portfolio covers 12 projects, with what I built and the stack behind each one.
 
-- [Portfolio](https://myportfolio-six-azure.vercel.app)
+- [Portfolio](https://arslanmurtaza.vercel.app)
 - [LinkedIn](https://www.linkedin.com/in/muhammad-arslan-programmer/)
 - Email: arslan41071@gmail.com
